@@ -1,0 +1,9 @@
+{
+  "name": "My Happy Countdown",
+  "short_name": "Happy Countdown",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff7fa",
+  "theme_color": "#fff7fa",
+  "description": "A pretty personal countdown for all the things to look forward to."
+}
