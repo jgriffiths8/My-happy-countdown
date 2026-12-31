@@ -12,3 +12,6 @@ For an installable home-screen app and offline service-worker support, upload th
 - No account, subscription, analytics, or external service is used.
 - Countdown entries and photos are stored locally in the browser. They do not automatically sync between devices.
 - Clearing browser data can remove saved countdowns, so export/backup functionality would be a useful next feature.
+
+## Backup and restore (version 2)
+Use **Back up my dates** to download a JSON backup containing countdown titles, dates, themes, and uploaded photos. In the other browser/device, open the app and choose **Restore a backup**. Choose merge to combine entries or replace to replace the current list. Keep the backup file somewhere safe.
